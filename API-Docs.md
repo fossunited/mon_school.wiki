@@ -10,7 +10,7 @@ Method: GET
 
 **Example:**
 
-<https://mon.school/api/method/mon_school.api.get_contest_entries>
+<https://mon.school/api/method/mon_school.api.get_contest_entries?contest=code-a-pookkalam>
 
 ## Get entry by a user
 
