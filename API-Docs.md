@@ -20,4 +20,4 @@ Method: GET
 
 **Example:**
 
-<https://mon.school/api/method/mon_school.api.get_contest_entry_of_user?email=foo@example.com>
+<https://mon.school/api/method/mon_school.api.get_contest_entry_of_user?contest=code-a-pookkalam&email=foo@example.com>
